@@ -110,7 +110,7 @@ Connection problems and failed commands are written to the ioBroker log. A persi
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.1.0 (2026-11-30)
 * (muffin142) maps with their blocking lines and zones are loaded; blocking lines can be enabled/disabled
 * (muffin142) map cleaning of a single zone via `parameters.mapId` / `parameters.boundaryId`
 

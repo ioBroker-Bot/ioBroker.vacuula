@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vacuula",
-    "version": "0.0.2",
+    "version": "0.1.0",
     "news": {
+      "0.1.0": {
+        "en": "maps with their blocking lines and zones are loaded; blocking lines can be enabled/disabled",
+        "de": "Karten mit Sperrlinien und Zonen sind geladen; Sperrlinien aktivierbar/deaktivierbar",
+        "ru": "загружаются карты с блокирующими линиями и зонами; блокирующие линии можно включить/выключить",
+        "pt": "mapas com suas linhas e zonas de bloqueio são carregados e ativados/desativados",
+        "nl": "kaarten met hun blokkerende lijnen en zones zijn geladen; blokkerende lijnen kunnen worden in- of uitgeschakeld",
+        "fr": "les cartes avec leurs lignes et zones de blocage sont chargées; les blocages peuvent être activés/désactivés",
+        "it": "le mappe con le linee e le zone di blocco sono caricate; abilitare/disattivare",
+        "es": "los mapas con sus líneas y zonas de bloqueo están cargados; las líneas de bloqueo se pueden activar o desactivar",
+        "pl": "mapy z ich liniami blokującymi i strefami są ładowane; linie blokujące można włączyć/wyłączyć",
+        "uk": "завантажуються карти з їх блокуючими лініями та зонами; блокуючі лінії можуть бути включені/відключені",
+        "zh-cn": "加载了带有阻塞线和区域的地图；可以启用/禁用阻塞线"
+      },
       "0.0.2": {
         "en": "enabled automated releases",
         "de": "aktivierte Automatismen",
